@@ -169,6 +169,9 @@
         <div class="sc-stato" data-draw="stato" data-source="sistema"></div>
       </div>
       <div class="sc-strats" data-draw="carte" data-source="strategie"></div>
+      <h2 class="sc-h" style="margin-top:8px">Criptovalute grandi · prova su carta dal vivo</h2>
+      <p class="sc-note" style="margin-top:-8px">Le due strategie promosse su anni di dati (BTC, ETH e altre grandi), 50 € finti ciascuna, aggiornate ogni giorno.</p>
+      <div class="sc-strats" data-draw="grandi" data-source="grandi"></div>
       <p class="sc-avviso"><b>Come leggerla.</b> «Giornata» è la prova dal vivo, su monete che nessuno conosceva prima. «Test sul passato» riprova le stesse regole sui dati già raccolti: è veloce, ma può ingannare. Ci fidiamo di una strategia solo quando vince <b>per più giornate di fila</b>.</p>
     </div>
   </section>
@@ -362,7 +365,28 @@
       }
       const regole = el_('dl', 'sc-regole');
       [['Compra', r.compra], ['Vende', r.vende], ['Punta', r.punta]].forEach(([k, t]) => { const g = el_('div'); g.append(el_('dt', '', k), el_('dd', '', t)); regole.append(g); });
-      c.append(testa, el_('p', 'frase', r.frase), notte, test, regole);
+      if (r.attiva) c.append(testa, el_('p', 'frase', r.frase), notte, test, regole);
+      else c.append(testa, el_('p', 'frase', r.frase), notte);
+      return c;
+    }));
+  });
+
+  dash.draw('grandi', (el) => {
+    const d = dash.data('grandi');
+    if (d.status === 'error') return sc.vuoto(el, 'Dati non disponibili.');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const colori = { tendenza: 'var(--green)', funding: 'var(--amber)' };
+    el.replaceChildren(...d.data.map((r) => {
+      const c = el_('article', 'sc-strat'); c.style.setProperty('--c', colori[r.id] || 'var(--cyan)');
+      c.dataset.source = 'grandi'; c.dataset.where = 'id=' + r.id;
+      const testa = el_('header'), v = +r.variazione_pct;
+      const nomi = el_('div'); nomi.append(el_('small', '', 'Dal ' + String(r.dal).split('-').reverse().join('/')), el_('h3', '', r.nome));
+      testa.append(el_('span', 'sc-lettera', r.id === 'tendenza' ? 'T' : 'F'), nomi,
+        el_('span', 'sc-verdetto ' + (v > 0 ? 'su' : v < 0 ? 'giu' : ''), v > 0 ? 'In guadagno' : v < 0 ? 'In perdita' : 'In pari'));
+      const num = el_('div', 'sc-num'), val = el_('span', 'val', sc.eur(+r.capitale_eur));
+      val.append(el_('em', segno(v), sc.pct(v)));
+      num.append(el_('span', 'lab', 'Capitale'), val, el_('span', 'sub', r.dettaglio));
+      c.append(testa, el_('p', 'frase', r.frase), num);
       return c;
     }));
   });

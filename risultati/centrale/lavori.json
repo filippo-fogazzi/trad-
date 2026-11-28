@@ -1,92 +1,134 @@
 [
  {
   "n": 1,
+  "quando": "27/11 20:30",
+  "chi": "Claude",
+  "cosa": "Registratore: più foto delle memecoin sopravvissute"
+ },
+ {
+  "n": 2,
+  "quando": "27/11 19:50",
+  "chi": "Registratore",
+  "cosa": "Registro: foto 2026-11-27T18:50Z"
+ },
+ {
+  "n": 3,
+  "quando": "27/11 14:32",
+  "chi": "Claude",
+  "cosa": "Studi su anni di dati 2026-11-27T13:32Z"
+ },
+ {
+  "n": 4,
+  "quando": "27/11 14:29",
+  "chi": "Claude",
+  "cosa": "Funding: salva il risultato anche con i numeri di numpy"
+ },
+ {
+  "n": 5,
+  "quando": "27/11 14:29",
+  "chi": "Claude",
+  "cosa": "Studi su anni di dati 2026-11-27T13:29Z"
+ },
+ {
+  "n": 6,
+  "quando": "27/11 14:26",
+  "chi": "Claude",
+  "cosa": "Funding dall'archivio pubblico di Binance (le API dei futures bloccano i server di GitHub)"
+ },
+ {
+  "n": 7,
+  "quando": "27/11 14:15",
+  "chi": "Claude",
+  "cosa": "Merge branch 'claude/new-session-szyl2y' of https://github.com/filippo-fogazzi/trad- into claude/new-session-szyl2y"
+ },
+ {
+  "n": 8,
+  "quando": "27/11 14:15",
+  "chi": "Claude",
+  "cosa": "Studi su anni di dati: tendenza sulle cripto grandi e funding dei perpetui"
+ },
+ {
+  "n": 9,
+  "quando": "27/11 14:08",
+  "chi": "Registratore",
+  "cosa": "Registro: foto 2026-11-27T13:08Z"
+ },
+ {
+  "n": 10,
+  "quando": "27/11 14:08",
+  "chi": "Claude",
+  "cosa": "Test anche sulle memecoin sopravvissute (1-7 giorni) e sulle operazioni lampo (2 e 5 minuti)"
+ },
+ {
+  "n": 11,
+  "quando": "27/11 09:57",
+  "chi": "Registratore",
+  "cosa": "Laboratorio meme 2026-11-27T08:57Z"
+ },
+ {
+  "n": 12,
+  "quando": "27/11 09:07",
+  "chi": "Registratore",
+  "cosa": "Registro: foto 2026-11-27T08:07Z"
+ },
+ {
+  "n": 13,
+  "quando": "27/11 04:19",
+  "chi": "Registratore",
+  "cosa": "Laboratorio meme 2026-11-27T03:19Z"
+ },
+ {
+  "n": 14,
+  "quando": "27/11 04:10",
+  "chi": "Registratore",
+  "cosa": "Laboratorio meme 2026-11-27T03:10Z"
+ },
+ {
+  "n": 15,
+  "quando": "27/11 03:26",
+  "chi": "Registratore",
+  "cosa": "Registro: foto 2026-11-27T02:26Z"
+ },
+ {
+  "n": 16,
+  "quando": "26/11 22:56",
+  "chi": "Registratore",
+  "cosa": "Laboratorio meme 2026-11-26T21:56Z"
+ },
+ {
+  "n": 17,
+  "quando": "26/11 22:47",
+  "chi": "Claude",
+  "cosa": "Sala comando: primo verdetto con le truffe vere (nessuna strategia promossa)"
+ },
+ {
+  "n": 18,
   "quando": "26/11 22:46",
   "chi": "Registratore",
   "cosa": "Laboratorio meme 2026-11-26T21:46Z"
  },
  {
-  "n": 2,
+  "n": 19,
   "quando": "26/11 21:45",
   "chi": "Registratore",
   "cosa": "Registro: foto 2026-11-26T20:45Z"
  },
  {
-  "n": 3,
+  "n": 20,
   "quando": "26/11 18:23",
   "chi": "Bot notturno",
   "cosa": "Risultati bot su carta 2026-11-26T17:23Z"
  },
  {
-  "n": 4,
+  "n": 21,
   "quando": "26/11 16:05",
   "chi": "Claude",
   "cosa": "Sala comando: i posti dei bot aspettano una strategia promossa"
  },
  {
-  "n": 5,
+  "n": 22,
   "quando": "26/11 16:05",
   "chi": "Registratore",
   "cosa": "Registro: foto 2026-11-26T15:04Z"
- },
- {
-  "n": 6,
-  "quando": "26/11 16:04",
-  "chi": "Claude",
-  "cosa": "Prima il test, poi i bot: i bot giocano solo le strategie promosse dal laboratorio"
- },
- {
-  "n": 7,
-  "quando": "26/11 15:56",
-  "chi": "Claude",
-  "cosa": "Sala comando: B, C e D con il controllo sulla liquidità bloccata"
- },
- {
-  "n": 8,
-  "quando": "26/11 15:55",
-  "chi": "Claude",
-  "cosa": "Le truffe nel test sul passato e controllo sulla liquidità bloccata per tutti i bot"
- },
- {
-  "n": 9,
-  "quando": "26/11 15:32",
-  "chi": "Registratore",
-  "cosa": "Registro: foto 2026-11-26T14:32Z"
- },
- {
-  "n": 10,
-  "quando": "26/11 12:42",
-  "chi": "Bot notturno",
-  "cosa": "Risultati bot su carta 2026-11-26T11:42Z"
- },
- {
-  "n": 11,
-  "quando": "26/11 10:21",
-  "chi": "Registratore",
-  "cosa": "Laboratorio meme 2026-11-26T09:21Z"
- },
- {
-  "n": 12,
-  "quando": "26/11 09:51",
-  "chi": "Registratore",
-  "cosa": "Registro: foto 2026-11-26T08:51Z"
- },
- {
-  "n": 13,
-  "quando": "26/11 07:00",
-  "chi": "Bot notturno",
-  "cosa": "Risultati bot su carta 2026-11-26T06:00Z"
- },
- {
-  "n": 14,
-  "quando": "26/11 04:29",
-  "chi": "Registratore",
-  "cosa": "Laboratorio meme 2026-11-26T03:29Z"
- },
- {
-  "n": 15,
-  "quando": "26/11 04:29",
-  "chi": "Registratore",
-  "cosa": "Laboratorio meme 2026-11-26T03:29Z"
  }
 ]

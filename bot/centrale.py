@@ -242,6 +242,9 @@ def main() -> None:
         pannello = esporta(notte)
         for json_notte in pannello.glob("*.json"):
             file[json_notte.stem] = json.loads(json_notte.read_text(encoding="utf-8"))
+    grandi = RADICE / "risultati" / "carta_grandi.json"
+    if grandi.exists():
+        file["grandi"] = json.loads(grandi.read_text(encoding="utf-8"))
     tutte_le_operazioni = operazioni_di_tutti()
     if tutte_le_operazioni:
         file["operazioni"] = tutte_le_operazioni

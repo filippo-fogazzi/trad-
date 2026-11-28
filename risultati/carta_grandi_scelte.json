@@ -1,0 +1,17 @@
+{
+ "inizio": "2026-11-28",
+ "cambio_eur_usd": 1.0939,
+ "tendenza": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "BNB",
+  "DOGE"
+ ],
+ "funding": [
+  "BTC",
+  "ETH",
+  "XRP",
+  "DOGE"
+ ]
+}
