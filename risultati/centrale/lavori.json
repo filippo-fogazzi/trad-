@@ -1,134 +1,110 @@
 [
  {
   "n": 1,
+  "quando": "28/11 19:03",
+  "chi": "Registratore",
+  "cosa": "Laboratorio meme 2026-11-28T18:03Z"
+ },
+ {
+  "n": 2,
+  "quando": "28/11 19:01",
+  "chi": "Registratore",
+  "cosa": "Laboratorio meme 2026-11-28T18:01Z"
+ },
+ {
+  "n": 3,
+  "quando": "28/11 18:36",
+  "chi": "Registratore",
+  "cosa": "Registro: foto 2026-11-28T17:36Z"
+ },
+ {
+  "n": 4,
+  "quando": "28/11 18:26",
+  "chi": "Claude",
+  "cosa": "Sala comando: dati con le criptovalute grandi"
+ },
+ {
+  "n": 5,
   "quando": "28/11 18:26",
   "chi": "Claude",
   "cosa": "Criptovalute grandi su carta 2026-11-28T17:26Z"
  },
  {
-  "n": 2,
+  "n": 6,
   "quando": "28/11 18:25",
   "chi": "Claude",
   "cosa": "Merge branch 'claude/new-session-szyl2y' of https://github.com/filippo-fogazzi/trad- into claude/new-session-szyl2y"
  },
  {
-  "n": 3,
+  "n": 7,
   "quando": "28/11 18:25",
   "chi": "Claude",
   "cosa": "Criptovalute grandi su carta dal vivo: Tendenza e Funding, 50 € finti ciascuno dal 28/11"
  },
  {
-  "n": 4,
+  "n": 8,
   "quando": "28/11 13:30",
   "chi": "Registratore",
   "cosa": "Laboratorio meme 2026-11-28T12:30Z"
  },
  {
-  "n": 5,
+  "n": 9,
   "quando": "28/11 12:53",
   "chi": "Registratore",
   "cosa": "Registro: foto 2026-11-28T11:53Z"
  },
  {
-  "n": 6,
+  "n": 10,
   "quando": "28/11 08:06",
   "chi": "Registratore",
   "cosa": "Laboratorio meme 2026-11-28T07:06Z"
  },
  {
-  "n": 7,
+  "n": 11,
   "quando": "28/11 07:55",
   "chi": "Registratore",
   "cosa": "Laboratorio meme 2026-11-28T06:55Z"
  },
  {
-  "n": 8,
+  "n": 12,
   "quando": "28/11 07:12",
   "chi": "Registratore",
   "cosa": "Registro: foto 2026-11-28T06:12Z"
  },
  {
-  "n": 9,
+  "n": 13,
   "quando": "28/11 02:32",
   "chi": "Registratore",
   "cosa": "Laboratorio meme 2026-11-28T01:32Z"
  },
  {
-  "n": 10,
+  "n": 14,
   "quando": "28/11 01:30",
   "chi": "Registratore",
   "cosa": "Registro: foto 2026-11-28T00:30Z"
  },
  {
-  "n": 11,
+  "n": 15,
   "quando": "27/11 21:02",
   "chi": "Registratore",
   "cosa": "Laboratorio meme 2026-11-27T20:02Z"
  },
  {
-  "n": 12,
+  "n": 16,
   "quando": "27/11 20:51",
   "chi": "Registratore",
   "cosa": "Laboratorio meme 2026-11-27T19:51Z"
  },
  {
-  "n": 13,
+  "n": 17,
   "quando": "27/11 20:30",
   "chi": "Claude",
   "cosa": "Registratore: più foto delle memecoin sopravvissute"
  },
  {
-  "n": 14,
+  "n": 18,
   "quando": "27/11 19:50",
   "chi": "Registratore",
   "cosa": "Registro: foto 2026-11-27T18:50Z"
- },
- {
-  "n": 15,
-  "quando": "27/11 14:32",
-  "chi": "Claude",
-  "cosa": "Studi su anni di dati 2026-11-27T13:32Z"
- },
- {
-  "n": 16,
-  "quando": "27/11 14:29",
-  "chi": "Claude",
-  "cosa": "Funding: salva il risultato anche con i numeri di numpy"
- },
- {
-  "n": 17,
-  "quando": "27/11 14:29",
-  "chi": "Claude",
-  "cosa": "Studi su anni di dati 2026-11-27T13:29Z"
- },
- {
-  "n": 18,
-  "quando": "27/11 14:26",
-  "chi": "Claude",
-  "cosa": "Funding dall'archivio pubblico di Binance (le API dei futures bloccano i server di GitHub)"
- },
- {
-  "n": 19,
-  "quando": "27/11 14:15",
-  "chi": "Claude",
-  "cosa": "Merge branch 'claude/new-session-szyl2y' of https://github.com/filippo-fogazzi/trad- into claude/new-session-szyl2y"
- },
- {
-  "n": 20,
-  "quando": "27/11 14:15",
-  "chi": "Claude",
-  "cosa": "Studi su anni di dati: tendenza sulle cripto grandi e funding dei perpetui"
- },
- {
-  "n": 21,
-  "quando": "27/11 14:08",
-  "chi": "Registratore",
-  "cosa": "Registro: foto 2026-11-27T13:08Z"
- },
- {
-  "n": 22,
-  "quando": "27/11 14:08",
-  "chi": "Claude",
-  "cosa": "Test anche sulle memecoin sopravvissute (1-7 giorni) e sulle operazioni lampo (2 e 5 minuti)"
  }
 ]
