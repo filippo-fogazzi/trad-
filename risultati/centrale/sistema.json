@@ -26,9 +26,9 @@
  {
   "id": "registratore",
   "attivita": "Registratore 24/7",
-  "stato": "in pausa",
-  "dettaglio": "10525 foto di 7329 memecoin",
-  "ultimo": "27/11 19:49",
+  "stato": "attivo",
+  "dettaglio": "13132 foto di 8993 memecoin",
+  "ultimo": "28/11 12:51",
   "prossimo": "foto caricate a fine turno, ogni 6 ore circa"
  },
  {
@@ -36,7 +36,7 @@
   "attivita": "Laboratorio meme",
   "stato": "pronto",
   "dettaglio": "Nessuna strategia promossa su 361: i bot restano fermi",
-  "ultimo": "27/11 14:08",
+  "ultimo": "28/11 18:25",
   "prossimo": "dopo ogni turno del registratore"
  },
  {
@@ -52,7 +52,7 @@
   "attivita": "Aggiornamento del pannello",
   "stato": "programmato",
   "dettaglio": "Claude aggiorna questa centrale e ti manda una notifica.",
-  "ultimo": "28/11 18:25",
+  "ultimo": "28/11 18:26",
   "prossimo": "domani alle 07:08"
  }
 ]
