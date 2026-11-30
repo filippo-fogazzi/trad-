@@ -82,7 +82,7 @@ def funding_hyperliquid(moneta: str, dal_ms: int) -> pd.DataFrame:
 def portafoglio_funding(monete: list[str]) -> dict:
     dal_ms = int(pd.Timestamp(INIZIO, tz="UTC").timestamp() * 1000)
     quota = CAPITALE_EUR / len(monete)
-    totale, mancanti, pagamenti = 0.0, [], 0
+    totale, mancanti, pagamenti, incassato = 0.0, [], 0, []
     for m in monete:
         try:
             f = funding_hyperliquid(m, dal_ms)
@@ -94,11 +94,13 @@ def portafoglio_funding(monete: list[str]) -> dict:
             continue
         totale += quota * float(funding.simula(f, sempre=True).iloc[-1]) / (1 - funding.COSTO_GIRO * funding.ESPOSIZIONE)
         pagamenti = max(pagamenti, len(f))   # l'ultima uscita simulata non c'è ancora: si è ancora dentro
+        incassato.append(f"{m} {f['tasso'].sum() * funding.ESPOSIZIONE * 100:+.3f}%")
     return {"id": "funding", "nome": "Funding", "capitale_eur": round(totale, 2),
             "variazione_pct": round((totale / CAPITALE_EUR - 1) * 100, 2),
             "frase": f"Moneta comprata + vendita allo scoperto uguale su {', '.join(monete)}: il prezzo si annulla, "
                      "si incassa il funding ogni ora (Hyperliquid).",
-            "dettaglio": f"{pagamenti} pagamenti di funding incassati" + (f" · dati mancanti per {', '.join(mancanti)}" if mancanti else "")}
+            "dettaglio": f"{pagamenti} pagamenti di funding; incassato finora (prima dei costi): {', '.join(incassato) or '—'}"
+                         + (f" · dati mancanti per {', '.join(mancanti)}" if mancanti else "")}
 
 
 def main() -> None:
