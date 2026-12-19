@@ -1,10 +1,10 @@
-# Laboratorio meme — 19/12/2026 21:01 UTC
+# Laboratorio meme — 19/12/2026 21:05 UTC
 
 **Soldi finti.** Foto salvate dal Registratore + prezzi al minuto da GeckoTerminal nelle 2,5 ore dopo ogni foto. Commissioni, slippage e perdita in caso di rug sono stime da `regole.yaml`.
 
 **Truffe vere:** solo foto di monete seguite dal registratore per 2,5 ore, con il minuto esatto del rug.
 
-Foto usate: **62900** di **37498** token · con prezzi successivi: **62584**.
+Foto usate: **62900** di **37498** token · con prezzi successivi: **62585**.
 
 ## Strategie promosse (0)
 
@@ -16,7 +16,7 @@ Nessuna.
 
 | Strategia | Operazioni | Vincenti | Media per operazione | Profit factor | Capitale (50€) |
 |---|---|---|---|---|---|
-| Compra tutto (senza filtri né controlli) | 35858 | 25.3% | -23.6% | 0.44 | -100.0% |
+| Compra tutto (senza filtri né controlli) | 35859 | 25.3% | -23.6% | 0.44 | -100.0% |
 
 ## Le 10 varianti con la media per operazione migliore (almeno 20 operazioni)
 
