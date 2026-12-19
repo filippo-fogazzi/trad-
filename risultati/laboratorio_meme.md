@@ -1,4 +1,4 @@
-# Laboratorio meme — 19/12/2026 03:57 UTC
+# Laboratorio meme — 19/12/2026 04:03 UTC
 
 **Soldi finti.** Foto salvate dal Registratore + prezzi al minuto da GeckoTerminal nelle 2,5 ore dopo ogni foto. Commissioni, slippage e perdita in caso di rug sono stime da `regole.yaml`.
 
