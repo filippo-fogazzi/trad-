@@ -1,4 +1,4 @@
-# Tendenza sulle criptovalute grandi — 14/12/2026 22:29 UTC
+# Tendenza sulle criptovalute grandi — 21/12/2026 12:56 UTC
 
 **Soldi finti, solo test.** Candele giornaliere Binance, decisione a fine giornata ed esecuzione all'apertura dopo, commissione 0,1% + slippage 0,05% a ogni compravendita.
 
@@ -9,105 +9,105 @@ Promossa = guadagna e rende meglio di *Compra e tieni* rispetto alla perdita mas
 - **Sopra la media di 50 giorni**: promossa su 5 monete su 6
 - **Media 10 sopra media 50**: promossa su 5 monete su 6
 - **Sopra la media di 20 giorni**: promossa su 4 monete su 6
-- **Rottura dei massimi di 20 giorni (esce sotto i minimi di 10)**: promossa su 4 monete su 6
+- **Media 20 sopra media 100**: promossa su 4 monete su 6
 - **Sopra la media di 200 giorni**: promossa su 3 monete su 6
-- **Media 20 sopra media 100**: promossa su 3 monete su 6
+- **Rottura dei massimi di 20 giorni (esce sotto i minimi di 10)**: promossa su 3 monete su 6
 - **Rottura dei massimi di 55 giorni (esce sotto i minimi di 20)**: promossa su 3 monete su 6
 - **Sopra la media di 100 giorni**: promossa su 2 monete su 6
 
 | Moneta | Strategia | Rendimento totale | All'anno | Perdita massima | Annuo / perdita | Operazioni | Tempo dentro |
 |---|---|---|---|---|---|---|---|
-| BTC | Sopra la media di 20 giorni | +516% | +24.8% | -68% | 0.36 | 170 | 52% |
+| BTC | Sopra la media di 20 giorni | +543% | +25.4% | -68% | 0.37 | 168 | 52% |
 | BTC | Sopra la media di 50 giorni | +3,941% | +56.9% | -58% | 0.97 | 76 | 53% |
 | BTC | Sopra la media di 100 giorni | +2,575% | +49.2% | -39% | 1.27 | 50 | 55% |
-| BTC | Sopra la media di 200 giorni | +861% | +31.7% | -64% | 0.49 | 31 | 55% |
+| BTC | Sopra la media di 200 giorni | +802% | +30.7% | -64% | 0.48 | 31 | 55% |
 | BTC | Media 10 sopra media 50 | +2,163% | +46.2% | -54% | 0.85 | 34 | 52% |
 | BTC | Media 20 sopra media 100 | +1,096% | +35.3% | -60% | 0.59 | 15 | 55% |
 | BTC | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +1,424% | +39.4% | -54% | 0.73 | 39 | 47% |
-| ETH | Sopra la media di 20 giorni | +1,957% | +44.5% | -55% | 0.8 | 150 | 50% |
+| ETH | Sopra la media di 20 giorni | +1,989% | +44.8% | -55% | 0.81 | 151 | 50% |
 | ETH | Sopra la media di 50 giorni | +3,137% | +52.8% | -55% | 0.96 | 76 | 52% |
-| ETH | Sopra la media di 200 giorni | +1,461% | +39.8% | -74% | 0.54 | 24 | 53% |
+| ETH | Sopra la media di 200 giorni | +1,364% | +38.7% | -74% | 0.52 | 24 | 52% |
 | ETH | Media 10 sopra media 50 | +2,871% | +51.2% | -60% | 0.85 | 35 | 52% |
+| ETH | Media 20 sopra media 100 | +1,334% | +38.3% | -73% | 0.53 | 15 | 54% |
 | ETH | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +1,079% | +35.1% | -64% | 0.55 | 20 | 37% |
-| SOL | Sopra la media di 20 giorni | +4,205% | +81.1% | -80% | 1.01 | 121 | 49% |
-| SOL | Sopra la media di 50 giorni | +12,080% | +113.3% | -69% | 1.63 | 63 | 48% |
-| SOL | Sopra la media di 100 giorni | +2,252% | +64.6% | -85% | 0.76 | 56 | 46% |
-| SOL | Sopra la media di 200 giorni | +2,510% | +67.3% | -66% | 1.01 | 22 | 46% |
-| SOL | Media 10 sopra media 50 | +16,736% | +124.5% | -75% | 1.66 | 25 | 47% |
-| SOL | Media 20 sopra media 100 | +2,578% | +68.0% | -81% | 0.83 | 16 | 48% |
-| SOL | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +5,095% | +86.5% | -73% | 1.19 | 32 | 37% |
-| BNB | Sopra la media di 20 giorni | +8,399% | +71.8% | -54% | 1.32 | 156 | 53% |
+| SOL | Sopra la media di 20 giorni | +4,205% | +80.7% | -80% | 1.01 | 121 | 48% |
+| SOL | Sopra la media di 50 giorni | +12,080% | +112.9% | -69% | 1.63 | 63 | 48% |
+| SOL | Sopra la media di 100 giorni | +2,252% | +64.3% | -85% | 0.75 | 56 | 46% |
+| SOL | Sopra la media di 200 giorni | +2,510% | +67.0% | -66% | 1.01 | 22 | 46% |
+| SOL | Media 10 sopra media 50 | +16,736% | +124.0% | -75% | 1.65 | 25 | 47% |
+| SOL | Media 20 sopra media 100 | +2,578% | +67.7% | -81% | 0.83 | 16 | 48% |
+| SOL | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +5,095% | +86.1% | -73% | 1.18 | 32 | 37% |
+| BNB | Sopra la media di 20 giorni | +8,692% | +72.5% | -54% | 1.33 | 155 | 53% |
 | BNB | Sopra la media di 50 giorni | +22,890% | +94.0% | -42% | 2.26 | 95 | 54% |
 | BNB | Media 10 sopra media 50 | +25,676% | +96.7% | -53% | 1.82 | 33 | 55% |
 | BNB | Media 20 sopra media 100 | +8,023% | +70.9% | -66% | 1.07 | 15 | 55% |
 | BNB | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +6,719% | +67.3% | -39% | 1.71 | 40 | 46% |
 | BNB | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +5,761% | +64.2% | -62% | 1.04 | 19 | 43% |
-| XRP | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +172% | +12.9% | -77% | 0.17 | 37 | 35% |
-| DOGE | Sopra la media di 50 giorni | +12,082% | +90.7% | -86% | 1.06 | 67 | 42% |
-| DOGE | Media 10 sopra media 50 | +11,170% | +88.7% | -74% | 1.19 | 29 | 43% |
-| DOGE | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +3,691% | +63.0% | -93% | 0.68 | 16 | 30% |
+| DOGE | Sopra la media di 50 giorni | +12,082% | +90.4% | -86% | 1.05 | 67 | 42% |
+| DOGE | Media 10 sopra media 50 | +11,170% | +88.4% | -74% | 1.19 | 29 | 42% |
+| DOGE | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +3,691% | +62.8% | -93% | 0.68 | 16 | 30% |
 
 ## Tutti i risultati
 
 | Moneta | Strategia | Rendimento totale | All'anno | Perdita massima | Annuo / perdita | Operazioni | Tempo dentro |
 |---|---|---|---|---|---|---|---|
-| BTC | Compra e tieni | +616% | +27.1% | -77% | 0.35 | 0 | 100% |
-| BTC | Sopra la media di 20 giorni | +516% | +24.8% | -68% | 0.36 | 170 | 52% |
+| BTC | Compra e tieni | +599% | +26.7% | -77% | 0.35 | 0 | 100% |
+| BTC | Sopra la media di 20 giorni | +543% | +25.4% | -68% | 0.37 | 168 | 52% |
 | BTC | Sopra la media di 50 giorni | +3,941% | +56.9% | -58% | 0.97 | 76 | 53% |
 | BTC | Sopra la media di 100 giorni | +2,575% | +49.2% | -39% | 1.27 | 50 | 55% |
-| BTC | Sopra la media di 200 giorni | +861% | +31.7% | -64% | 0.49 | 31 | 55% |
+| BTC | Sopra la media di 200 giorni | +802% | +30.7% | -64% | 0.48 | 31 | 55% |
 | BTC | Media 10 sopra media 50 | +2,163% | +46.2% | -54% | 0.85 | 34 | 52% |
 | BTC | Media 20 sopra media 100 | +1,096% | +35.3% | -60% | 0.59 | 15 | 55% |
 | BTC | Media 50 sopra media 200 | +315% | +18.9% | -67% | 0.28 | 9 | 55% |
 | BTC | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +1,424% | +39.4% | -54% | 0.73 | 39 | 47% |
 | BTC | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +790% | +30.5% | -48% | 0.64 | 21 | 42% |
-| ETH | Compra e tieni | +562% | +25.9% | -79% | 0.33 | 0 | 100% |
-| ETH | Sopra la media di 20 giorni | +1,957% | +44.5% | -55% | 0.8 | 150 | 50% |
+| ETH | Compra e tieni | +574% | +26.2% | -79% | 0.33 | 0 | 100% |
+| ETH | Sopra la media di 20 giorni | +1,989% | +44.8% | -55% | 0.81 | 151 | 50% |
 | ETH | Sopra la media di 50 giorni | +3,137% | +52.8% | -55% | 0.96 | 76 | 52% |
 | ETH | Sopra la media di 100 giorni | +892% | +32.2% | -75% | 0.43 | 60 | 54% |
-| ETH | Sopra la media di 200 giorni | +1,461% | +39.8% | -74% | 0.54 | 24 | 53% |
+| ETH | Sopra la media di 200 giorni | +1,364% | +38.7% | -74% | 0.52 | 24 | 52% |
 | ETH | Media 10 sopra media 50 | +2,871% | +51.2% | -60% | 0.85 | 35 | 52% |
 | ETH | Media 20 sopra media 100 | +1,334% | +38.3% | -73% | 0.53 | 15 | 54% |
-| ETH | Media 50 sopra media 200 | +366% | +20.6% | -79% | 0.26 | 9 | 54% |
+| ETH | Media 50 sopra media 200 | +372% | +20.8% | -79% | 0.26 | 9 | 53% |
 | ETH | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +689% | +28.6% | -63% | 0.45 | 44 | 40% |
 | ETH | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +1,079% | +35.1% | -64% | 0.55 | 20 | 37% |
-| SOL | Compra e tieni | +1,632% | +56.8% | -96% | 0.59 | 0 | 100% |
-| SOL | Sopra la media di 20 giorni | +4,205% | +81.1% | -80% | 1.01 | 121 | 49% |
-| SOL | Sopra la media di 50 giorni | +12,080% | +113.3% | -69% | 1.63 | 63 | 48% |
-| SOL | Sopra la media di 100 giorni | +2,252% | +64.6% | -85% | 0.76 | 56 | 46% |
-| SOL | Sopra la media di 200 giorni | +2,510% | +67.3% | -66% | 1.01 | 22 | 46% |
-| SOL | Media 10 sopra media 50 | +16,736% | +124.5% | -75% | 1.66 | 25 | 47% |
-| SOL | Media 20 sopra media 100 | +2,578% | +68.0% | -81% | 0.83 | 16 | 48% |
-| SOL | Media 50 sopra media 200 | +612% | +36.3% | -78% | 0.46 | 7 | 48% |
-| SOL | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +5,095% | +86.5% | -73% | 1.19 | 32 | 37% |
-| SOL | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +5,691% | +89.7% | -70% | 1.28 | 14 | 33% |
-| BNB | Compra e tieni | +4,404% | +59.0% | -76% | 0.78 | 0 | 100% |
-| BNB | Sopra la media di 20 giorni | +8,399% | +71.8% | -54% | 1.32 | 156 | 53% |
+| SOL | Compra e tieni | +1,693% | +57.5% | -96% | 0.6 | 0 | 100% |
+| SOL | Sopra la media di 20 giorni | +4,205% | +80.7% | -80% | 1.01 | 121 | 48% |
+| SOL | Sopra la media di 50 giorni | +12,080% | +112.9% | -69% | 1.63 | 63 | 48% |
+| SOL | Sopra la media di 100 giorni | +2,252% | +64.3% | -85% | 0.75 | 56 | 46% |
+| SOL | Sopra la media di 200 giorni | +2,510% | +67.0% | -66% | 1.01 | 22 | 46% |
+| SOL | Media 10 sopra media 50 | +16,736% | +124.0% | -75% | 1.65 | 25 | 47% |
+| SOL | Media 20 sopra media 100 | +2,578% | +67.7% | -81% | 0.83 | 16 | 48% |
+| SOL | Media 50 sopra media 200 | +612% | +36.2% | -78% | 0.46 | 7 | 48% |
+| SOL | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +5,095% | +86.1% | -73% | 1.18 | 32 | 37% |
+| SOL | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +5,691% | +89.4% | -70% | 1.27 | 14 | 33% |
+| BNB | Compra e tieni | +4,127% | +57.8% | -76% | 0.76 | 0 | 100% |
+| BNB | Sopra la media di 20 giorni | +8,692% | +72.5% | -54% | 1.33 | 155 | 53% |
 | BNB | Sopra la media di 50 giorni | +22,890% | +94.0% | -42% | 2.26 | 95 | 54% |
 | BNB | Sopra la media di 100 giorni | +6,456% | +66.5% | -78% | 0.85 | 63 | 54% |
-| BNB | Sopra la media di 200 giorni | +1,063% | +34.8% | -76% | 0.46 | 51 | 54% |
+| BNB | Sopra la media di 200 giorni | +842% | +31.4% | -76% | 0.41 | 51 | 54% |
 | BNB | Media 10 sopra media 50 | +25,676% | +96.7% | -53% | 1.82 | 33 | 55% |
 | BNB | Media 20 sopra media 100 | +8,023% | +70.9% | -66% | 1.07 | 15 | 55% |
-| BNB | Media 50 sopra media 200 | +756% | +29.9% | -77% | 0.39 | 12 | 54% |
+| BNB | Media 50 sopra media 200 | +593% | +26.6% | -77% | 0.34 | 12 | 54% |
 | BNB | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +6,719% | +67.3% | -39% | 1.71 | 40 | 46% |
 | BNB | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +5,761% | +64.2% | -62% | 1.04 | 19 | 43% |
-| XRP | Compra e tieni | +45% | +4.7% | -83% | 0.06 | 0 | 100% |
-| XRP | Sopra la media di 20 giorni | +290% | +18.0% | -80% | 0.23 | 172 | 43% |
-| XRP | Sopra la media di 50 giorni | +138% | +11.1% | -82% | 0.14 | 104 | 44% |
+| XRP | Compra e tieni | +49% | +5.0% | -83% | 0.06 | 0 | 100% |
+| XRP | Sopra la media di 20 giorni | +295% | +18.2% | -80% | 0.23 | 172 | 43% |
+| XRP | Sopra la media di 50 giorni | +168% | +12.8% | -82% | 0.16 | 103 | 43% |
 | XRP | Sopra la media di 100 giorni | -74% | -15.1% | -92% | -0.16 | 80 | 42% |
 | XRP | Sopra la media di 200 giorni | -39% | -5.9% | -92% | -0.06 | 49 | 43% |
-| XRP | Media 10 sopra media 50 | +80% | +7.5% | -67% | 0.11 | 41 | 44% |
+| XRP | Media 10 sopra media 50 | +109% | +9.4% | -67% | 0.14 | 40 | 44% |
 | XRP | Media 20 sopra media 100 | -82% | -18.7% | -93% | -0.2 | 24 | 44% |
 | XRP | Media 50 sopra media 200 | -80% | -17.7% | -92% | -0.19 | 12 | 46% |
 | XRP | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +172% | +12.9% | -77% | 0.17 | 37 | 35% |
 | XRP | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +8% | +1.0% | -84% | 0.01 | 18 | 23% |
-| DOGE | Compra e tieni | +1,147% | +40.4% | -94% | 0.43 | 0 | 100% |
-| DOGE | Sopra la media di 20 giorni | +4,922% | +69.3% | -83% | 0.84 | 134 | 42% |
-| DOGE | Sopra la media di 50 giorni | +12,082% | +90.7% | -86% | 1.06 | 67 | 42% |
-| DOGE | Sopra la media di 100 giorni | +1,764% | +48.2% | -95% | 0.5 | 50 | 42% |
-| DOGE | Sopra la media di 200 giorni | +2,577% | +55.5% | -90% | 0.62 | 35 | 40% |
-| DOGE | Media 10 sopra media 50 | +11,170% | +88.7% | -74% | 1.19 | 29 | 43% |
-| DOGE | Media 20 sopra media 100 | +1,180% | +40.9% | -94% | 0.44 | 20 | 43% |
-| DOGE | Media 50 sopra media 200 | +4,240% | +66.0% | -77% | 0.85 | 8 | 41% |
-| DOGE | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +1,937% | +49.9% | -76% | 0.66 | 30 | 32% |
-| DOGE | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +3,691% | +63.0% | -93% | 0.68 | 16 | 30% |
+| DOGE | Compra e tieni | +1,172% | +40.6% | -94% | 0.43 | 0 | 100% |
+| DOGE | Sopra la media di 20 giorni | +4,783% | +68.4% | -83% | 0.83 | 135 | 42% |
+| DOGE | Sopra la media di 50 giorni | +12,082% | +90.4% | -86% | 1.05 | 67 | 42% |
+| DOGE | Sopra la media di 100 giorni | +1,764% | +48.0% | -95% | 0.5 | 50 | 42% |
+| DOGE | Sopra la media di 200 giorni | +2,577% | +55.4% | -90% | 0.61 | 35 | 40% |
+| DOGE | Media 10 sopra media 50 | +11,170% | +88.4% | -74% | 1.19 | 29 | 42% |
+| DOGE | Media 20 sopra media 100 | +1,180% | +40.7% | -94% | 0.43 | 20 | 43% |
+| DOGE | Media 50 sopra media 200 | +4,240% | +65.8% | -77% | 0.85 | 8 | 40% |
+| DOGE | Rottura dei massimi di 20 giorni (esce sotto i minimi di 10) | +1,937% | +49.8% | -76% | 0.66 | 30 | 32% |
+| DOGE | Rottura dei massimi di 55 giorni (esce sotto i minimi di 20) | +3,691% | +62.8% | -93% | 0.68 | 16 | 30% |
