@@ -1,10 +1,10 @@
-# Laboratorio meme — 25/12/2026 22:33 UTC
+# Laboratorio meme — 26/12/2026 04:14 UTC
 
 **Soldi finti.** Foto salvate dal Registratore + prezzi al minuto da GeckoTerminal nelle 2,5 ore dopo ogni foto. Commissioni, slippage e perdita in caso di rug sono stime da `regole.yaml`.
 
 **Truffe vere:** solo foto di monete seguite dal registratore per 2,5 ore, con il minuto esatto del rug.
 
-Foto usate: **78620** di **46213** token · con prezzi successivi: **78117**.
+Foto usate: **79269** di **46572** token · con prezzi successivi: **78681**.
 
 ## Strategie promosse (0)
 
@@ -16,7 +16,7 @@ Nessuna.
 
 | Strategia | Operazioni | Vincenti | Media per operazione | Profit factor | Capitale (50€) |
 |---|---|---|---|---|---|
-| Compra tutto (senza filtri né controlli) | 44290 | 24.4% | -23.9% | 0.43 | -100.0% |
+| Compra tutto (senza filtri né controlli) | 44597 | 24.4% | -23.9% | 0.43 | -100.0% |
 
 ## Le 10 varianti con la media per operazione migliore (almeno 20 operazioni)
 
@@ -26,9 +26,9 @@ Nessuna.
 | sopravvissute · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -8% · max 60 min | 21 | 19.0% | -1.1% | 0.95 | -46.3% |
 | sopravvissute · liq ≥5k · vol5m ≥5k · truffe senza LP · stop -8% · max 10 min | 21 | 14.3% | -2.1% | 0.9 | -49.1% |
 | sopravvissute · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -8% · max 10 min | 21 | 14.3% | -2.1% | 0.9 | -49.1% |
-| nuove · liq ≥15k · vol5m ≥1k · truffe senza LP · stop -20% · max 2 min | 9877 | 41.8% | -2.5% | 0.6 | -100.0% |
-| nuove · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -20% · max 2 min | 8819 | 40.3% | -2.7% | 0.6 | -100.0% |
-| nuove · liq ≥5k · vol5m ≥1k · truffe senza LP · stop -20% · max 2 min | 12693 | 44.0% | -2.9% | 0.59 | -100.0% |
+| nuove · liq ≥15k · vol5m ≥1k · truffe senza LP · stop -20% · max 2 min | 9938 | 41.8% | -2.5% | 0.6 | -100.0% |
+| nuove · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -20% · max 2 min | 8876 | 40.4% | -2.7% | 0.6 | -100.0% |
+| nuove · liq ≥5k · vol5m ≥1k · truffe senza LP · stop -20% · max 2 min | 12788 | 44.0% | -2.9% | 0.59 | -100.0% |
 | sopravvissute · liq ≥5k · vol5m ≥5k · truffe senza LP · stop -8% · max 5 min | 21 | 14.3% | -3.2% | 0.85 | -52.7% |
 | sopravvissute · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -8% · max 5 min | 21 | 14.3% | -3.2% | 0.85 | -52.7% |
 | sopravvissute · liq ≥5k · vol5m ≥5k · truffe senza LP · stop -8% · max 25 min | 21 | 19.0% | -3.2% | 0.85 | -52.9% |
