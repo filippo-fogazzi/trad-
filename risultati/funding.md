@@ -1,4 +1,4 @@
-# Funding dei contratti perpetui — 21/12/2026 12:58 UTC
+# Funding dei contratti perpetui — 28/12/2026 14:14 UTC
 
 **Soldi finti, solo test.** Metà capitale nella moneta, metà come garanzia di una vendita allo scoperto uguale sul perpetuo Binance: il prezzo si annulla e si incassa il funding. Costi 0,25% a ogni entrata o uscita.
 
