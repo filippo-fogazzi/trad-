@@ -1,10 +1,10 @@
-# Laboratorio meme — 27/12/2026 20:07 UTC
+# Laboratorio meme — 28/12/2026 01:44 UTC
 
 **Soldi finti.** Foto salvate dal Registratore + prezzi al minuto da GeckoTerminal nelle 2,5 ore dopo ogni foto. Commissioni, slippage e perdita in caso di rug sono stime da `regole.yaml`.
 
 **Truffe vere:** solo foto di monete seguite dal registratore per 2,5 ore, con il minuto esatto del rug.
 
-Foto usate: **84744** di **50184** token · con prezzi successivi: **84021**.
+Foto usate: **85345** di **50523** token · con prezzi successivi: **84602**.
 
 ## Strategie promosse (0)
 
@@ -16,7 +16,7 @@ Nessuna.
 
 | Strategia | Operazioni | Vincenti | Media per operazione | Profit factor | Capitale (50€) |
 |---|---|---|---|---|---|
-| Compra tutto (senza filtri né controlli) | 47162 | 24.1% | -23.7% | 0.43 | -100.0% |
+| Compra tutto (senza filtri né controlli) | 47489 | 24.1% | -23.7% | 0.43 | -100.0% |
 
 ## Le 10 varianti con la media per operazione migliore (almeno 20 operazioni)
 
@@ -30,8 +30,8 @@ Nessuna.
 | sopravvissute · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -20% · max 60 min | 21 | 28.6% | +7.7% | 1.27 | -28.5% |
 | sopravvissute · liq ≥5k · vol5m ≥5k · truffe senza LP · stop -8% · max 5 min | 21 | 19.0% | +7.5% | 1.3 | -29.3% |
 | sopravvissute · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -8% · max 5 min | 21 | 19.0% | +7.5% | 1.3 | -29.3% |
-| nuove · liq ≥40k · vol5m ≥25k · truffe senza LP · stop -20% · max 2 min | 1718 | 9.6% | +7.4% | 2.12 | -100.0% |
 | sopravvissute · liq ≥5k · vol5m ≥5k · truffe senza LP · stop -8% · max 2 min | 21 | 14.3% | +7.4% | 1.3 | -29.4% |
+| sopravvissute · liq ≥15k · vol5m ≥5k · truffe senza LP · stop -8% · max 2 min | 21 | 14.3% | +7.4% | 1.3 | -29.4% |
 
 ## Come leggerlo
 
