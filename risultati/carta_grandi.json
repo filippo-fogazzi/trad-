@@ -7,16 +7,16 @@
   "frase": "Sopra la media di 50 giorni su BTC, ETH, SOL, BNB, DOGE: dentro quando il prezzo è sopra la media, fuori in contanti quando ci scende sotto.",
   "dettaglio": "Oggi dentro: nessuna · fuori: BTC, ETH, SOL, BNB, DOGE",
   "dal": "2026-11-28",
-  "aggiornato": "27/12/2026 06:08 UTC"
+  "aggiornato": "28/12/2026 07:04 UTC"
  },
  {
   "id": "funding",
   "nome": "Funding",
-  "capitale_eur": 50.01,
+  "capitale_eur": 50.02,
   "variazione_pct": 0.03,
   "frase": "Moneta comprata + vendita allo scoperto uguale su BTC, ETH, XRP, DOGE: il prezzo si annulla, si incassa il funding ogni ora (Hyperliquid).",
-  "dettaglio": "703 pagamenti di funding; incassato finora (prima dei costi): BTC +0.295%, ETH +0.281%, XRP +0.006%, DOGE +0.030%",
+  "dettaglio": "728 pagamenti di funding; incassato finora (prima dei costi): BTC +0.310%, ETH +0.285%, XRP +0.009%, DOGE +0.026%",
   "dal": "2026-11-28",
-  "aggiornato": "27/12/2026 06:08 UTC"
+  "aggiornato": "28/12/2026 07:04 UTC"
  }
 ]
