@@ -1,6 +1,6 @@
-# Criptovalute grandi su carta dal vivo — 01/01/2027 07:22 UTC
+# Criptovalute grandi su carta dal vivo — 02/01/2027 06:52 UTC
 
 **Soldi finti.** Partenza 2026-11-28 con 50 € finti per portafoglio.
 
-- **Tendenza**: 50.00 € (+0.00%) · Oggi dentro: ETH · fuori: BTC, SOL, BNB, DOGE
-- **Funding**: 50.03 € (+0.06%) · 824 pagamenti di funding; incassato finora (prima dei costi): BTC +0.368%, ETH +0.327%, XRP +0.008%, DOGE +0.044%
+- **Tendenza**: 49.68 € (-0.65%) · Oggi dentro: nessuna · fuori: BTC, ETH, SOL, BNB, DOGE
+- **Funding**: 50.03 € (+0.06%) · 847 pagamenti di funding; incassato finora (prima dei costi): BTC +0.373%, ETH +0.326%, XRP +0.004%, DOGE +0.033%

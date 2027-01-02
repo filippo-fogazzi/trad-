@@ -2,12 +2,12 @@
  {
   "id": "tendenza",
   "nome": "Tendenza",
-  "capitale_eur": 50.0,
-  "variazione_pct": 0.0,
+  "capitale_eur": 49.68,
+  "variazione_pct": -0.65,
   "frase": "Sopra la media di 50 giorni su BTC, ETH, SOL, BNB, DOGE: dentro quando il prezzo è sopra la media, fuori in contanti quando ci scende sotto.",
-  "dettaglio": "Oggi dentro: ETH · fuori: BTC, SOL, BNB, DOGE",
+  "dettaglio": "Oggi dentro: nessuna · fuori: BTC, ETH, SOL, BNB, DOGE",
   "dal": "2026-11-28",
-  "aggiornato": "01/01/2027 07:22 UTC"
+  "aggiornato": "02/01/2027 06:52 UTC"
  },
  {
   "id": "funding",
@@ -15,8 +15,8 @@
   "capitale_eur": 50.03,
   "variazione_pct": 0.06,
   "frase": "Moneta comprata + vendita allo scoperto uguale su BTC, ETH, XRP, DOGE: il prezzo si annulla, si incassa il funding ogni ora (Hyperliquid).",
-  "dettaglio": "824 pagamenti di funding; incassato finora (prima dei costi): BTC +0.368%, ETH +0.327%, XRP +0.008%, DOGE +0.044%",
+  "dettaglio": "847 pagamenti di funding; incassato finora (prima dei costi): BTC +0.373%, ETH +0.326%, XRP +0.004%, DOGE +0.033%",
   "dal": "2026-11-28",
-  "aggiornato": "01/01/2027 07:22 UTC"
+  "aggiornato": "02/01/2027 06:52 UTC"
  }
 ]
